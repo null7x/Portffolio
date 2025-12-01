@@ -1,85 +1,94 @@
+/* null7x Skills - Custom Design */
+
 .skills-main-div {
   display: flex;
-  overflow: hidden;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 0;
 }
 
 .skills-header {
-  font-size: 60px;
-  line-height: normal;
-  font-family: "Google Sans Regular";
+  font-size: 48px;
+  line-height: 1.2;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
   text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.skills-header::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+  border-radius: 2px;
 }
 
 .skills-text {
-  font-size: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.85;
 }
 
 .skills-text-div {
-  margin-left: 50px;
-  font-family: "Google Sans Regular";
+  margin-left: 40px;
+  font-family: "Inter", sans-serif;
 }
 
 .skills-main-div > * {
   flex: 1;
-  margin-bottom: 30px;
 }
 
 .skills-image-div > * {
   max-width: 100%;
   height: auto;
-  margin-top: 100px;
+  filter: drop-shadow(0 0 30px rgba(108, 92, 231, 0.2));
 }
 
 .skills-heading {
-  font-size: 56px;
-  font-weight: 400;
-  font-family: "Google Sans Regular";
-  line-height: normal;
+  font-size: 36px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  line-height: 1.2;
+  margin-bottom: 20px;
 }
 
 /* Media Query */
 @media (max-width: 1380px) {
   .skills-heading {
-    font-size: 40px;
+    font-size: 32px;
   }
   .skills-header {
-    font-size: 50px;
+    font-size: 40px;
   }
-  /* .skills-image-div > img {
-    margin-top: 0px;
-  } */
 }
+
 @media (max-width: 768px) {
   .skills-heading {
-    font-size: 30px;
+    font-size: 26px;
     text-align: center;
   }
   .skills-header {
-    font-size: 30px;
-  }
-  .greeting-text-p {
-    font-size: 16px;
-    line-height: normal;
+    font-size: 28px;
   }
   .skills-main-div {
     flex-direction: column;
+    gap: 30px;
   }
   .skills-text-div {
-    margin-left: 0px;
-    margin: 20px;
+    margin-left: 0;
+    padding: 0 20px;
   }
   .skills-text {
-    font-size: 16px;
-  }
-  .skills-text-subtitle {
     font-size: 16px;
     text-align: center;
   }
   .skills-image-div {
-    /* display: none; */
     order: 2;
-  }
-  .skills-image-div > * {
-    margin-top: 0px;
   }
 }

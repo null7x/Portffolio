@@ -1,94 +1,147 @@
+/* null7x Greeting - Custom Design */
+
 .main {
   width: 90%;
   padding: 20px 10px;
-  margin: 0px auto;
+  margin: 0 auto;
   margin-top: 4rem;
 }
+
 .greet-main {
   width: 90%;
-  padding: 20px 10px;
-  margin: 0px auto;
-  margin-top: 2rem;
-}
-
-.gretting-main {
-  width: 90%;
-  padding: 20px 10px;
-  margin: 0px auto;
+  max-width: 1200px;
+  padding: 40px 20px;
+  margin: 0 auto;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
 }
 
 .greeting-main {
   display: flex;
+  align-items: center;
+  gap: 60px;
 }
 
 .greeting-main > * {
   flex: 1;
-  margin-bottom: 30px;
 }
-.button-greeting-div {
-  display: flex;
-  margin-top: 20px;
+
+.greeting-text-div {
+  position: relative;
 }
 
 .greeting-text {
-  margin-top: 80px;
-  font-size: 70px;
+  font-size: 72px;
   line-height: 1.1;
-  font-family: "Google Sans Bold";
+  font-family: "Inter", sans-serif;
+  font-weight: 800;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+}
+
+.greeting-text::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+  border-radius: 2px;
 }
 
 .greeting-nickname {
-  font-size: 30px;
-  line-height: 0px;
-  font-family: "Google Sans Bold Italic";
+  font-size: 24px;
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 500;
+  margin: 20px 0;
+  padding: 8px 16px;
+  background: rgba(108, 92, 231, 0.15);
+  border: 1px solid rgba(108, 92, 231, 0.3);
+  border-radius: 8px;
+  display: inline-block;
 }
 
 .greeting-text-p {
-  font-size: 40px;
-  line-height: 40px;
-  margin-right: 40px;
-  font-family: "Google Sans Medium";
+  font-size: 24px;
+  line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  margin: 30px 0;
+  opacity: 0.85;
+}
+
+.button-greeting-div {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.greeting-image-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .greeting-image-div > * {
   max-width: 100%;
   height: auto;
+  filter: drop-shadow(0 0 30px rgba(108, 92, 231, 0.3));
+}
+
+.portfolio-repo-btn-div {
+  margin-top: 30px;
 }
 
 /* Media Query */
 @media (max-width: 1380px) {
   .greeting-text {
-    font-size: 50px;
+    font-size: 56px;
   }
   .greeting-text-p {
     font-size: 20px;
   }
 }
+
 @media (max-width: 768px) {
-  .button-greeting-div {
-    justify-content: space-around;
+  .greet-main {
+    padding: 20px 15px;
+    min-height: auto;
   }
+
+  .greeting-main {
+    flex-direction: column-reverse;
+    gap: 30px;
+    text-align: center;
+  }
+
   .greeting-text {
-    font-size: 30px;
-    margin-top: 0px;
-    text-align: center;
+    font-size: 36px;
+    margin-top: 20px;
   }
+
+  .greeting-text::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
   .greeting-nickname {
-    font-size: 25px;
-    text-align: center;
+    font-size: 18px;
   }
+
   .greeting-text-p {
     font-size: 16px;
-    margin-right: 0px;
-    line-height: normal;
-    text-align: center;
+    line-height: 1.5;
   }
-  .greeting-main {
-    display: block;
+
+  .button-greeting-div {
+    justify-content: center;
+    flex-wrap: wrap;
   }
 
   .portfolio-repo-btn-div {
-    width: 100%;
     display: flex;
     justify-content: center;
   }

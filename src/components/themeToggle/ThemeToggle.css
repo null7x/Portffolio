@@ -1,0 +1,73 @@
+/* null7x Theme Toggle */
+
+.theme-toggle {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+}
+
+.toggle-track {
+  position: relative;
+  width: 60px;
+  height: 30px;
+  background: rgba(108, 92, 231, 0.2);
+  border: 2px solid rgba(108, 92, 231, 0.3);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  transition: all 0.3s ease;
+}
+
+.toggle-track:hover {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 15px rgba(108, 92, 231, 0.3);
+}
+
+.toggle-track.light {
+  background: rgba(255, 200, 50, 0.2);
+  border-color: rgba(255, 200, 50, 0.5);
+}
+
+.toggle-icon {
+  font-size: 14px;
+  z-index: 1;
+}
+
+.toggle-thumb {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  left: 4px;
+}
+
+.toggle-track.light .toggle-thumb {
+  left: calc(100% - 26px);
+  background: linear-gradient(135deg, #ffc107, #ffeb3b);
+}
+
+@media (max-width: 768px) {
+  .toggle-track {
+    width: 50px;
+    height: 26px;
+  }
+
+  .toggle-thumb {
+    width: 18px;
+    height: 18px;
+  }
+
+  .toggle-track.light .toggle-thumb {
+    left: calc(100% - 22px);
+  }
+
+  .toggle-icon {
+    font-size: 12px;
+  }
+}

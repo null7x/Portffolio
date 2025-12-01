@@ -1,9 +1,22 @@
+/* null7x Experience Accordion - Custom Design */
+
 .experience-accord {
-  margin: 50px;
+  margin: 50px auto;
+  max-width: 900px;
 }
 
 .accord-panel {
-  font-family: "Google Sans Regular";
+  font-family: "Inter", sans-serif;
+  background: rgba(18, 18, 26, 0.6);
+  border: 1px solid rgba(108, 92, 231, 0.15);
+  border-radius: 16px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.accord-panel:hover {
+  border-color: rgba(108, 92, 231, 0.3);
 }
 
 @media (max-width: 768px) {

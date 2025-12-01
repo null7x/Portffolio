@@ -5,9 +5,20 @@ import Button from "../../components/button/Button";
 import { greeting } from "../../portfolio";
 import { Fade } from "react-reveal";
 import FeelingProud from "./FeelingProud";
+import StatsCounter from "../../components/stats/StatsCounter";
+import { useLanguage } from "../../context/LanguageContext";
 
 export default function Greeting(props) {
   const theme = props.theme;
+  const { t } = useLanguage();
+
+  const stats = [
+    { value: 10, label: t("stats.projects"), suffix: "+" },
+    { value: 2, label: t("stats.experience"), suffix: "+" },
+    { value: 500, label: t("stats.commits"), suffix: "+" },
+    { value: 15, label: t("stats.technologies"), suffix: "+" },
+  ];
+
   return (
     <Fade bottom duration={2000} distance="40px">
       <div className="greet-main" id="greeting">
@@ -38,17 +49,10 @@ export default function Greeting(props) {
                   className="portfolio-repo-btn"
                 />
               </div>
-              {/* <div className="button-greeting-div">
-              <Button text="Contact me" href="#contact" />
-              <Button text="See my resume" newTab={true} href={greeting.resumeLink} />
-            </div> */}
+              <StatsCounter stats={stats} theme={theme} />
             </div>
           </div>
           <div className="greeting-image-div">
-            {/* <img
-							alt="saad sitting on table"
-							src={require("../../assets/images/feelingProud.svg")}
-						></img> */}
             <FeelingProud theme={theme} />
           </div>
         </div>

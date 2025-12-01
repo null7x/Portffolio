@@ -8,7 +8,7 @@ import Opensource from "../pages/opensource/Opensource";
 import Contact from "../pages/contact/ContactComponent";
 import Projects from "../pages/projects/Projects";
 import { settings } from "../portfolio.js";
-import Error404 from "../pages/errors/error404/Error";
+import Error404 from "../pages/errors/Error404";
 
 export default class Main extends Component {
   render() {

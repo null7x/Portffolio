@@ -1,15 +1,21 @@
+/* null7x Projects Page - Custom Design */
+
 .projects-main {
   width: 100%;
   text-align: center;
+  min-height: 100vh;
 }
 
 .basic-projects {
-  margin-left: 5%;
-  margin-right: 5%;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 0 20px;
 }
 
 .projects-heading-div {
   display: flex;
+  align-items: center;
+  gap: 60px;
 }
 
 .projects-heading-div > * {
@@ -29,89 +35,117 @@
 .projects-heading-img-div > * {
   max-width: 100%;
   height: auto;
+  filter: drop-shadow(0 0 30px rgba(108, 92, 231, 0.2));
 }
 
 .projects-heading-text {
-  font-size: 56px;
-  font-weight: 400;
-  font-family: "Google Sans Medium";
-  line-height: 1.1;
+  font-size: 48px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  line-height: 1.2;
   text-align: center;
-  margin-top: 80px;
+  margin-top: 60px;
+  position: relative;
+}
+
+.projects-heading-text::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+  border-radius: 2px;
 }
 
 .projects-heading-sub-text {
-  font-size: 30px;
-  font-family: "Google Sans Regular";
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
   text-align: center;
-  margin-bottom: 10px;
+  margin: 30px 0;
+  color: #a0a0b0;
 }
 
 .projects-header-detail-text {
-  font-size: 20px;
-  line-height: 30px;
-  margin-top: 0px;
-  margin-left: 20px;
-  margin-right: 20px;
-  font-family: "Google Sans Medium";
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 20px auto;
+  max-width: 700px;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  color: #a0a0b0;
 }
+
 .publications-heading-text-div {
   text-align: center;
-  font-family: "Google Sans Regular";
-  margin-top: 70px;
+  font-family: "Inter", sans-serif;
+  margin-top: 80px;
 }
 
 .publications-heading-text {
-  font-size: 56px;
-  font-weight: 600;
+  font-size: 36px;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
 }
+
+.publications-heading-text::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+  border-radius: 2px;
+}
+
 .repo-cards-div-main {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: 1rem 1rem;
-  margin-left: 40px;
-  margin-right: 40px;
-  margin-top: 60px;
+  gap: 20px;
+  justify-content: center;
+  margin: 50px auto;
+  max-width: 1100px;
 }
 
 @media (max-width: 1380px) {
   .projects-heading-text {
-    font-size: 50px;
-    margin-top: 80px;
+    font-size: 40px;
+    margin-top: 60px;
   }
   .projects-heading-sub-text {
-    font-size: 25px;
+    font-size: 20px;
   }
 }
 
 @media (max-width: 768px) {
   .projects-heading-text,
   .publications-heading-text {
-    font-size: 30px;
-    margin-top: 20px;
+    font-size: 28px;
+    margin-top: 30px;
   }
 
   .projects-heading-sub-text {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .projects-heading-div {
     flex-direction: column;
+    gap: 30px;
   }
 
   .projects-header-detail-text {
-    font-size: 16px;
-    margin-right: 0px;
-    margin-left: 0px;
-    line-height: normal;
-    text-align: center;
+    font-size: 15px;
+    padding: 0 20px;
   }
 
   .repo-cards-div-main {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    margin-left: 10px;
-    margin-right: 10px;
-    margin-top: 30px;
+    margin: 30px 15px;
+    gap: 15px;
   }
 }
